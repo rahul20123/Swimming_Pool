@@ -1,0 +1,6 @@
+{
+  "name": "BAU Swimming Pool Booking",
+  "description": "A fully-featured Swimming Pool Booking & Membership management application with real-time slot selection, calendar booking, reviews, simulated secure payments, group discounts, and user & admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
